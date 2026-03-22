@@ -1,0 +1,11 @@
+const { DataTypes } = require('sequelize');
+const sequelize = require('../config/db');
+
+const Tablero = sequelize.define('Tablero', {
+  nombre: {
+    type: DataTypes.STRING,
+    allowNull: false
+  }
+});
+
+module.exports = Tablero;
